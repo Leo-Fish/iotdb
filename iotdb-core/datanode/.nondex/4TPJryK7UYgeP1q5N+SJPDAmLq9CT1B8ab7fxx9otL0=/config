@@ -1,0 +1,11 @@
+nondexFilter=.*
+nondexMode=FULL
+nondexSeed=20089144
+nondexStart=674
+nondexEnd=1010
+nondexPrintstack=false
+nondexDir=/home/zyu49/iotdb/iotdb-core/datanode/.nondex
+nondexJarDir=/home/zyu49/iotdb/iotdb-core/datanode/.nondex
+nondexExecid=4TPJryK7UYgeP1q5N+SJPDAmLq9CT1B8ab7fxx9otL0=
+nondexLogging=CONFIG
+test=org.apache.iotdb.db.queryengine.plan.planner.distribution.AlignByDeviceOrderByLimitOffsetTest#orderByDeviceTest2
